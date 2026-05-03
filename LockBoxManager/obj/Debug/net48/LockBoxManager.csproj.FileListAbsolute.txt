@@ -1,0 +1,10 @@
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\obj\Debug\net48\LockBoxManager.csproj.AssemblyReference.cache
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\obj\Debug\net48\LockBoxManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\obj\Debug\net48\LockBoxManager.AssemblyInfoInputs.cache
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\obj\Debug\net48\LockBoxManager.AssemblyInfo.cs
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\obj\Debug\net48\LockBoxManager.csproj.CoreCompileInputs.cache
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\bin\Debug\net48\LockBoxManager.exe.config
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\bin\Debug\net48\LockBoxManager.exe
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\bin\Debug\net48\LockBoxManager.pdb
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\obj\Debug\net48\LockBoxManager.exe
+C:\Users\Glenn Mandagi\source\repos\LockBoxManager\obj\Debug\net48\LockBoxManager.pdb
